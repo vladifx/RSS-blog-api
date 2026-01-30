@@ -1,0 +1,7 @@
+export enum ArticleStatus {
+  PENDING = 'PENDING',
+  PROCESSING = 'PROCESSING',
+  DONE = 'DONE',
+  DUPLICATE = 'DUPLICATE',
+  FAILED = 'FAILED',
+}
